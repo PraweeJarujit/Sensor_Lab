@@ -1,0 +1,125 @@
+{
+  "status": "FAIL",
+  "reasons": [
+    "saturation",
+    "possible blink/EOG samples",
+    "possible EMG jumps"
+  ],
+  "checks": {
+    "rate Hz": [
+      513.911,
+      true
+    ],
+    "valid fraction": [
+      1.0,
+      true
+    ],
+    "coverage target": [
+      "95%",
+      true
+    ],
+    "checksum": [
+      0,
+      true
+    ],
+    "length/row errors": [
+      0,
+      true
+    ],
+    "host gaps": [
+      0,
+      true
+    ],
+    "flatline": [
+      false,
+      true
+    ],
+    "saturation": [
+      3,
+      false
+    ],
+    "possible blink/EOG samples": [
+      328,
+      false
+    ],
+    "possible EMG jumps": [
+      1,
+      false
+    ],
+    "samples": [
+      {
+        "baseline": 15426,
+        "wait": 220,
+        "stimulus": 30845
+      },
+      true
+    ],
+    "seconds": [
+      {
+        "baseline": 30.004,
+        "wait": 0.46,
+        "stimulus": 60.001
+      },
+      true
+    ],
+    "label mismatch": [
+      false,
+      true
+    ]
+  },
+  "phase_rates": {
+    "baseline": 514.1269494155227,
+    "stimulus": 514.0760248858422
+  },
+  "actual_sampling_rate": 513.9114642866712,
+  "invalid_fraction": 0.0,
+  "samples": 46491,
+  "parser_errors": {
+    "checksum": 0,
+    "length": 0,
+    "rows": 0
+  },
+  "subject_id": "S01",
+  "trial_id": "T03_positive",
+  "clip_id": 3,
+  "label": 1,
+  "planned_sec": {
+    "baseline": 30,
+    "stimulus": 60
+  },
+  "actual_sec": {
+    "baseline": 30.004262599999493,
+    "wait": 0.4598832000001494,
+    "stimulus": 60.00085300000046
+  },
+  "transitions_utc": {
+    "baseline": "2026-12-25T09:48:47.487264+00:00",
+    "wait": "2026-12-25T09:49:17.491527+00:00",
+    "stimulus": "2026-12-25T09:49:17.951410+00:00",
+    "done": "2026-12-25T09:50:17.952292+00:00"
+  },
+  "timing_uncertainty": "Host receive UTC, not ADC. Serial buffering and manual marker delay unknown.",
+  "self_report_valence": 9,
+  "label_mismatch": false,
+  "port": "COM3",
+  "device": "TGAM 57600 8N1 512 Hz",
+  "sample_counts": {
+    "baseline": 15426,
+    "wait": 220,
+    "stimulus": 30845
+  },
+  "completion": "complete",
+  "config": {
+    "baseline": 30,
+    "stimulus": 60,
+    "pilot": 15,
+    "stale": 3,
+    "gap": 0.25,
+    "coverage": 0.9,
+    "target": 0.95,
+    "rate": [
+      486.4,
+      537.6
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "status": "FAIL",
+  "reasons": [
+    "valid fraction",
+    "saturation",
+    "possible EMG jumps"
+  ],
+  "checks": {
+    "rate Hz": [
+      514.115,
+      true
+    ],
+    "valid fraction": [
+      0.0,
+      false
+    ],
+    "checksum": [
+      0,
+      true
+    ],
+    "length/row errors": [
+      0,
+      true
+    ],
+    "host gaps": [
+      0,
+      true
+    ],
+    "flatline": [
+      false,
+      true
+    ],
+    "saturation": [
+      186,
+      false
+    ],
+    "possible blink/EOG samples": [
+      0,
+      true
+    ],
+    "possible EMG jumps": [
+      1,
+      false
+    ],
+    "samples": [
+      {
+        "pilot": 7712
+      },
+      true
+    ],
+    "seconds": [
+      {
+        "pilot": 15.001
+      },
+      true
+    ],
+    "label mismatch": [
+      false,
+      true
+    ]
+  },
+  "phase_rates": {
+    "pilot": 514.1150514020823
+  },
+  "actual_sampling_rate": 514.1150514020823,
+  "invalid_fraction": 1.0,
+  "samples": 7712,
+  "parser_errors": {
+    "checksum": 0,
+    "length": 0,
+    "rows": 0
+  },
+  "subject_id": "S01",
+  "trial_id": "pilot",
+  "clip_id": 0,
+  "label": null,
+  "planned_sec": {
+    "pilot": 15
+  },
+  "actual_sec": {
+    "pilot": 15.000533400000677
+  },
+  "transitions_utc": {
+    "pilot": "2026-12-25T09:27:39.791066+00:00",
+    "done": "2026-12-25T09:27:54.791627+00:00"
+  },
+  "timing_uncertainty": "Host receive UTC, not ADC. Serial buffering and manual marker delay unknown.",
+  "self_report_valence": null,
+  "label_mismatch": false,
+  "port": "COM3",
+  "device": "TGAM 57600 8N1 512 Hz",
+  "sample_counts": {
+    "pilot": 7712
+  },
+  "completion": "complete",
+  "config": {
+    "baseline": 30,
+    "stimulus": 60,
+    "pilot": 15,
+    "stale": 3,
+    "gap": 0.25,
+    "coverage": 0.95,
+    "rate": [
+      486.4,
+      537.6
+    ]
+  }
+}

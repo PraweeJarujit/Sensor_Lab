@@ -1,0 +1,124 @@
+{
+  "status": "FAIL",
+  "reasons": [
+    "saturation",
+    "possible blink/EOG samples"
+  ],
+  "checks": {
+    "rate Hz": [
+      513.86,
+      true
+    ],
+    "valid fraction": [
+      1.0,
+      true
+    ],
+    "coverage target": [
+      "95%",
+      true
+    ],
+    "checksum": [
+      0,
+      true
+    ],
+    "length/row errors": [
+      0,
+      true
+    ],
+    "host gaps": [
+      0,
+      true
+    ],
+    "flatline": [
+      false,
+      true
+    ],
+    "saturation": [
+      23,
+      false
+    ],
+    "possible blink/EOG samples": [
+      168,
+      false
+    ],
+    "possible EMG jumps": [
+      0,
+      true
+    ],
+    "samples": [
+      {
+        "baseline": 15416,
+        "wait": 266,
+        "stimulus": 30849
+      },
+      true
+    ],
+    "seconds": [
+      {
+        "baseline": 30.012,
+        "wait": 0.526,
+        "stimulus": 60.014
+      },
+      true
+    ],
+    "label mismatch": [
+      false,
+      true
+    ]
+  },
+  "phase_rates": {
+    "baseline": 513.6596874955961,
+    "stimulus": 514.029810406449
+  },
+  "actual_sampling_rate": 513.8598053336393,
+  "invalid_fraction": 0.0,
+  "samples": 46531,
+  "parser_errors": {
+    "checksum": 0,
+    "length": 0,
+    "rows": 0
+  },
+  "subject_id": "S01",
+  "trial_id": "T02_positive",
+  "clip_id": 2,
+  "label": 1,
+  "planned_sec": {
+    "baseline": 30,
+    "stimulus": 60
+  },
+  "actual_sec": {
+    "baseline": 30.012088499999663,
+    "wait": 0.5258180000000721,
+    "stimulus": 60.01402909999979
+  },
+  "transitions_utc": {
+    "baseline": "2026-12-25T09:47:01.077431+00:00",
+    "wait": "2026-12-25T09:47:31.089540+00:00",
+    "stimulus": "2026-12-25T09:47:31.615339+00:00",
+    "done": "2026-12-25T09:48:31.629411+00:00"
+  },
+  "timing_uncertainty": "Host receive UTC, not ADC. Serial buffering and manual marker delay unknown.",
+  "self_report_valence": 9,
+  "label_mismatch": false,
+  "port": "COM3",
+  "device": "TGAM 57600 8N1 512 Hz",
+  "sample_counts": {
+    "baseline": 15416,
+    "wait": 266,
+    "stimulus": 30849
+  },
+  "completion": "complete",
+  "config": {
+    "baseline": 30,
+    "stimulus": 60,
+    "pilot": 15,
+    "stale": 3,
+    "gap": 0.25,
+    "coverage": 0.9,
+    "target": 0.95,
+    "rate": [
+      486.4,
+      537.6
+    ]
+  }
+}

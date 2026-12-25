@@ -1,0 +1,110 @@
+{
+  "status": "FAIL",
+  "reasons": [
+    "valid fraction",
+    "saturation",
+    "samples",
+    "seconds",
+    "stopped"
+  ],
+  "checks": {
+    "rate Hz": [
+      518.101,
+      true
+    ],
+    "valid fraction": [
+      0.0,
+      false
+    ],
+    "checksum": [
+      0,
+      true
+    ],
+    "length/row errors": [
+      0,
+      true
+    ],
+    "host gaps": [
+      0,
+      true
+    ],
+    "flatline": [
+      false,
+      true
+    ],
+    "saturation": [
+      1637,
+      false
+    ],
+    "possible blink/EOG samples": [
+      0,
+      true
+    ],
+    "possible EMG jumps": [
+      0,
+      true
+    ],
+    "samples": [
+      {
+        "pilot": 3100
+      },
+      false
+    ],
+    "seconds": [
+      {
+        "pilot": 5.983
+      },
+      false
+    ],
+    "label mismatch": [
+      false,
+      true
+    ]
+  },
+  "phase_rates": {
+    "pilot": 518.1010293664688
+  },
+  "actual_sampling_rate": 518.1010293664688,
+  "invalid_fraction": 1.0,
+  "samples": 3100,
+  "parser_errors": {
+    "checksum": 0,
+    "length": 0,
+    "rows": 0
+  },
+  "subject_id": "S01",
+  "trial_id": "pilot",
+  "clip_id": 0,
+  "label": null,
+  "planned_sec": {
+    "pilot": 15
+  },
+  "actual_sec": {
+    "pilot": 5.983388999999988
+  },
+  "transitions_utc": {
+    "pilot": "2026-12-25T09:28:55.783844+00:00",
+    "interrupted": "2026-12-25T09:29:01.767235+00:00"
+  },
+  "timing_uncertainty": "Host receive UTC, not ADC. Serial buffering and manual marker delay unknown.",
+  "self_report_valence": null,
+  "label_mismatch": false,
+  "port": "COM3",
+  "device": "TGAM 57600 8N1 512 Hz",
+  "sample_counts": {
+    "pilot": 3100
+  },
+  "completion": "stopped",
+  "config": {
+    "baseline": 30,
+    "stimulus": 60,
+    "pilot": 15,
+    "stale": 3,
+    "gap": 0.25,
+    "coverage": 0.95,
+    "rate": [
+      486.4,
+      537.6
+    ]
+  }
+}

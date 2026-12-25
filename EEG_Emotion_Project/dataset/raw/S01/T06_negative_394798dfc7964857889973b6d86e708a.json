@@ -1,0 +1,127 @@
+{
+  "status": "FAIL",
+  "reasons": [
+    "valid fraction",
+    "coverage target",
+    "saturation",
+    "possible blink/EOG samples",
+    "possible EMG jumps"
+  ],
+  "checks": {
+    "rate Hz": [
+      513.934,
+      true
+    ],
+    "valid fraction": [
+      0.31567,
+      false
+    ],
+    "coverage target": [
+      "95%",
+      false
+    ],
+    "checksum": [
+      0,
+      true
+    ],
+    "length/row errors": [
+      0,
+      true
+    ],
+    "host gaps": [
+      0,
+      true
+    ],
+    "flatline": [
+      false,
+      true
+    ],
+    "saturation": [
+      1084,
+      false
+    ],
+    "possible blink/EOG samples": [
+      9515,
+      false
+    ],
+    "possible EMG jumps": [
+      435,
+      false
+    ],
+    "samples": [
+      {
+        "baseline": 15419,
+        "wait": 271,
+        "stimulus": 30839
+      },
+      true
+    ],
+    "seconds": [
+      {
+        "baseline": 30.017,
+        "wait": 0.513,
+        "stimulus": 60.004
+      },
+      true
+    ],
+    "label mismatch": [
+      false,
+      true
+    ]
+  },
+  "phase_rates": {
+    "baseline": 513.6674468177744,
+    "stimulus": 513.9455865997264
+  },
+  "actual_sampling_rate": 513.9344156240487,
+  "invalid_fraction": 0.6843259042747534,
+  "samples": 46529,
+  "parser_errors": {
+    "checksum": 0,
+    "length": 0,
+    "rows": 0
+  },
+  "subject_id": "S01",
+  "trial_id": "T06_negative",
+  "clip_id": 6,
+  "label": 0,
+  "planned_sec": {
+    "baseline": 30,
+    "stimulus": 60
+  },
+  "actual_sec": {
+    "baseline": 30.01747549999982,
+    "wait": 0.5130160000007891,
+    "stimulus": 60.00440669999989
+  },
+  "transitions_utc": {
+    "baseline": "2026-12-25T09:56:37.500947+00:00",
+    "wait": "2026-12-25T09:57:07.518458+00:00",
+    "stimulus": "2026-12-25T09:57:08.031441+00:00",
+    "done": "2026-12-25T09:58:08.035866+00:00"
+  },
+  "timing_uncertainty": "Host receive UTC, not ADC. Serial buffering and manual marker delay unknown.",
+  "self_report_valence": 1,
+  "label_mismatch": false,
+  "port": "COM3",
+  "device": "TGAM 57600 8N1 512 Hz",
+  "sample_counts": {
+    "baseline": 15419,
+    "wait": 271,
+    "stimulus": 30839
+  },
+  "completion": "complete",
+  "config": {
+    "baseline": 30,
+    "stimulus": 60,
+    "pilot": 15,
+    "stale": 3,
+    "gap": 0.25,
+    "coverage": 0.9,
+    "target": 0.95,
+    "rate": [
+      486.4,
+      537.6
+    ]
+  }
+}

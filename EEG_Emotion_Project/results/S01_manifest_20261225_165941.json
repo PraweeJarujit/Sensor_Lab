@@ -1,0 +1,292 @@
+{
+  "recordings": [
+    {
+      "trial": "T01_positive",
+      "label": 1,
+      "valence": 8,
+      "status": "PASS",
+      "reasons": [],
+      "start": "2026-12-25T09:45:06.855119+00:00",
+      "samples": 46461,
+      "hz": 513.973,
+      "max_gap_sec": 0.08201,
+      "errors": {
+        "checksum": 0,
+        "length": 0,
+        "rows": 0
+      },
+      "phases": {
+        "baseline": {
+          "n": 15427,
+          "valid": 15427,
+          "sat": 0
+        },
+        "wait": {
+          "n": 205,
+          "valid": 205,
+          "sat": 0
+        },
+        "stimulus": {
+          "n": 30829,
+          "valid": 30829,
+          "sat": 0
+        }
+      },
+      "duration": {
+        "baseline": 30.000365199999578,
+        "wait": 0.39158769999994547,
+        "stimulus": 60.00383910000073
+      },
+      "windows_checked": 56,
+      "windows_valid_no_saturation": 56,
+      "files": {
+        "dataset/raw/S01/T01_positive_3adcee57a2a84e359c7793e8c39cce7b.csv": "d7ba1ed957aa50a6d1b230c82a59f4fb9db757834e9bafc82fe4c8ec275a8340",
+        "dataset/raw/S01/T01_positive_3adcee57a2a84e359c7793e8c39cce7b.json": "360a8c8e2364634b8f8f9fdb0b57c9faecdf259d9cee6c0d61dce2523d336615"
+      }
+    },
+    {
+      "trial": "T02_positive",
+      "label": 1,
+      "valence": 9,
+      "status": "FAIL",
+      "reasons": [
+        "saturation",
+        "possible blink/EOG samples"
+      ],
+      "start": "2026-12-25T09:47:01.077431+00:00",
+      "samples": 46531,
+      "hz": 513.86,
+      "max_gap_sec": 0.0962,
+      "errors": {
+        "checksum": 0,
+        "length": 0,
+        "rows": 0
+      },
+      "phases": {
+        "baseline": {
+          "n": 15416,
+          "valid": 15416,
+          "sat": 23
+        },
+        "wait": {
+          "n": 266,
+          "valid": 266,
+          "sat": 0
+        },
+        "stimulus": {
+          "n": 30849,
+          "valid": 30849,
+          "sat": 0
+        }
+      },
+      "duration": {
+        "baseline": 30.012088499999663,
+        "wait": 0.5258180000000721,
+        "stimulus": 60.01402909999979
+      },
+      "windows_checked": 56,
+      "windows_valid_no_saturation": 56,
+      "files": {
+        "dataset/raw/S01/T02_positive_0128c301a5204678a4e75c8cf6ac6cd1.csv": "5911a68ac83737185234f10674177b2f7f92b8ae8a13119677e7bcd8fd75b7aa",
+        "dataset/raw/S01/T02_positive_0128c301a5204678a4e75c8cf6ac6cd1.json": "b8f482f62bba66adc6ab557dfff2613f81d659b747cf5d8183978af81927da35"
+      }
+    },
+    {
+      "trial": "T03_positive",
+      "label": 1,
+      "valence": 9,
+      "status": "FAIL",
+      "reasons": [
+        "saturation",
+        "possible blink/EOG samples",
+        "possible EMG jumps"
+      ],
+      "start": "2026-12-25T09:48:47.487264+00:00",
+      "samples": 46491,
+      "hz": 513.911,
+      "max_gap_sec": 0.06749,
+      "errors": {
+        "checksum": 0,
+        "length": 0,
+        "rows": 0
+      },
+      "phases": {
+        "baseline": {
+          "n": 15426,
+          "valid": 15426,
+          "sat": 0
+        },
+        "wait": {
+          "n": 220,
+          "valid": 220,
+          "sat": 0
+        },
+        "stimulus": {
+          "n": 30845,
+          "valid": 30845,
+          "sat": 3
+        }
+      },
+      "duration": {
+        "baseline": 30.004262599999493,
+        "wait": 0.4598832000001494,
+        "stimulus": 60.00085300000046
+      },
+      "windows_checked": 56,
+      "windows_valid_no_saturation": 52,
+      "files": {
+        "dataset/raw/S01/T03_positive_1b0190a94b774062baebaccff82f85b1.csv": "51f26f3aeace76bd16e12bbfcda0eb09dd9c579156ecfba833f9aa2e01c544dd",
+        "dataset/raw/S01/T03_positive_1b0190a94b774062baebaccff82f85b1.json": "c393841bd261450adfa13f7af91f281867d7335df127138de4024dedcb574b41"
+      }
+    },
+    {
+      "trial": "T04_negative",
+      "label": 0,
+      "valence": 1,
+      "status": "WARNING",
+      "reasons": [
+        "possible blink/EOG samples"
+      ],
+      "start": "2026-12-25T09:52:09.324294+00:00",
+      "samples": 46462,
+      "hz": 513.976,
+      "max_gap_sec": 0.06743,
+      "errors": {
+        "checksum": 0,
+        "length": 0,
+        "rows": 0
+      },
+      "phases": {
+        "baseline": {
+          "n": 15420,
+          "valid": 15420,
+          "sat": 0
+        },
+        "wait": {
+          "n": 207,
+          "valid": 207,
+          "sat": 0
+        },
+        "stimulus": {
+          "n": 30835,
+          "valid": 30835,
+          "sat": 0
+        }
+      },
+      "duration": {
+        "baseline": 30.004804899999726,
+        "wait": 0.3871588000001793,
+        "stimulus": 60.00520880000022
+      },
+      "windows_checked": 56,
+      "windows_valid_no_saturation": 56,
+      "files": {
+        "dataset/raw/S01/T04_negative_96cf0853830a4795bd8caeba1c8619ea.csv": "6ee1ba0b7899866a6c5d0b64617f7619308b76f7462f98e7c0d2cb42293f7e66",
+        "dataset/raw/S01/T04_negative_96cf0853830a4795bd8caeba1c8619ea.json": "7eafd97dd8673b3c51cbc86dd6eec932e41443e72395e1e4fbde06d1d314744e"
+      }
+    },
+    {
+      "trial": "T05_negative",
+      "label": 0,
+      "valence": 1,
+      "status": "WARNING",
+      "reasons": [
+        "possible blink/EOG samples"
+      ],
+      "start": "2026-12-25T09:54:26.907898+00:00",
+      "samples": 47719,
+      "hz": 514.004,
+      "max_gap_sec": 0.06735,
+      "errors": {
+        "checksum": 0,
+        "length": 0,
+        "rows": 0
+      },
+      "phases": {
+        "baseline": {
+          "n": 15414,
+          "valid": 15414,
+          "sat": 0
+        },
+        "wait": {
+          "n": 1458,
+          "valid": 1458,
+          "sat": 0
+        },
+        "stimulus": {
+          "n": 30847,
+          "valid": 30847,
+          "sat": 0
+        }
+      },
+      "duration": {
+        "baseline": 30.000915799999348,
+        "wait": 2.8340454999997746,
+        "stimulus": 60.00283750000017
+      },
+      "windows_checked": 56,
+      "windows_valid_no_saturation": 56,
+      "files": {
+        "dataset/raw/S01/T05_negative_ba1bbf71fbb3467492890bd1630d450b.csv": "be7284f1701cdf94ea4a6aa2131b96903a666dff3cf0c5c35461e31c46f62d0c",
+        "dataset/raw/S01/T05_negative_ba1bbf71fbb3467492890bd1630d450b.json": "871e4a746a562918145071a10bb8f8022f54b7fdfe54299ddf2966929b83dbee"
+      }
+    },
+    {
+      "trial": "T06_negative",
+      "label": 0,
+      "valence": 1,
+      "status": "FAIL",
+      "reasons": [
+        "valid fraction",
+        "coverage target",
+        "saturation",
+        "possible blink/EOG samples",
+        "possible EMG jumps"
+      ],
+      "start": "2026-12-25T09:56:37.500947+00:00",
+      "samples": 46529,
+      "hz": 513.934,
+      "max_gap_sec": 0.08184,
+      "errors": {
+        "checksum": 0,
+        "length": 0,
+        "rows": 0
+      },
+      "phases": {
+        "baseline": {
+          "n": 15419,
+          "valid": 12128,
+          "sat": 142
+        },
+        "wait": {
+          "n": 271,
+          "valid": 0,
+          "sat": 0
+        },
+        "stimulus": {
+          "n": 30839,
+          "valid": 2560,
+          "sat": 942
+        }
+      },
+      "duration": {
+        "baseline": 30.01747549999982,
+        "wait": 0.5130160000007891,
+        "stimulus": 60.00440669999989
+      },
+      "windows_checked": 56,
+      "windows_valid_no_saturation": 0,
+      "files": {
+        "dataset/raw/S01/T06_negative_394798dfc7964857889973b6d86e708a.csv": "a1348d3f8c1b49cd17d2e5f8017a3ac4de96ddcdb87a70a5a4ca1ec1d916c21a",
+        "dataset/raw/S01/T06_negative_394798dfc7964857889973b6d86e708a.json": "ab668f6525c9787e1815daf0e91e4dcd76fad97e1bcb2109b132f3546ec34885"
+      }
+    }
+  ],
+  "excluded": [
+    [
+      "T05_negative_bda5a15044324755ab791ba2b2dd43d7",
+      "stopped"
+    ]
+  ],
+  "window_note": "Diagnostic only: stimulus 2560 samples, step 512, valid and abs(raw)<2047, no host gaps. No EOG/EMG exclusion."
+}
